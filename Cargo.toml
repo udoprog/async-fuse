@@ -7,7 +7,6 @@ rust-version = "1.64"
 description = "Helpers for fusing asynchronous computations."
 documentation = "https://docs.rs/async-fuse"
 readme = "README.md"
-homepage = "https://github.com/udoprog/async-fuse"
 repository = "https://github.com/udoprog/async-fuse"
 license = "MIT OR Apache-2.0"
 keywords = ["async", "future", "futures"]
