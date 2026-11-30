@@ -30,7 +30,6 @@ jobs:
           - "--no-default-features"
           - "--no-default-features --features alloc"
           - "--no-default-features --features alloc,std"
-          - "--no-default-features --features alloc,std,futures-core"
           - "--no-default-features --features alloc,std,stream03"
           - "--all-features"
     steps:
